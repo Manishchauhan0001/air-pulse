@@ -120,3 +120,4 @@ The app gracefully falls back to realistic mock data when the API is unavailable
 | 201–300 | Very Unhealthy | Stay indoors |
 | 301–500 | Hazardous | Emergency conditions |
 # air-pulse
+# air-pulse
