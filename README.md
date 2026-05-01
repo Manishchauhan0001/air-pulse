@@ -119,3 +119,4 @@ The app gracefully falls back to realistic mock data when the API is unavailable
 | 151–200 | Unhealthy | Avoid outdoor activities |
 | 201–300 | Very Unhealthy | Stay indoors |
 | 301–500 | Hazardous | Emergency conditions |
+# air-pulse
